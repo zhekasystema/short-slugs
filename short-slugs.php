@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Short Slugs — короткие ярлыки записей
- * Plugin URI:  https://github.com/jekfev/short-slugs
+ * Plugin URI:  https://github.com/zhekasystema/short-slugs
  * Description: Новые записи получают короткий ярлык: не больше N слов, без предлогов и союзов; отдельный режим для постановлений и решений. Уже выданные адреса не меняются.
  * Version: 1.0.0
  * Requires PHP: 7.1
